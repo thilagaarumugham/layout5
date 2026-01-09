@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Divine Aura</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg divine-navbar">
+    <div class="container">
+      <a class="navbar-brand divine-logo" href="#">DIVINE AURA</a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="menu">
+        <ul class="navbar-nav gap-4">
+          <li class="nav-item"><a class="nav-link divine-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link divine-link" href="collections.html">Collections</a></li>
+          <li class="nav-item"><a class="nav-link divine-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link divine-link" href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="divine-icons">
+        <i class="fa fa-search"></i>
+        <i class="fa fa-heart"></i>
+        <a href="signup.html" data-bs-toggle="modal" data-bs-target="#cartModal">
+          <i class="fa fa-shopping-cart"></i>
+        </a>
+        <i class="bi bi-person-circle fs-3" data-bs-toggle="modal" data-bs-target="#loginModal"
+          style="cursor:pointer"></i>
+  </nav>
+  </div>
+  </div>
+  </nav>
+
+  <div class="modal fade" id="loginModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 p-4">
+
+        <p class="text-center mb-2">Welcome back to Divine Aura</p>
+        <h5 class="text-center mb-3">Sign In</h5>
+
+        <label>Email Address</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-envelope"></i></span>
+          <input type="email" class="form-control" placeholder="you@example.com">
+        </div>
+
+        <label>Password</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-lock"></i></span>
+          <input type="password" class="form-control" placeholder="Enter your password">
+        </div>
+
+        <div class="d-flex justify-content-between mb-3">
+          <div><input type="checkbox"> Remember me</div>
+          <a href="#" class="text-decoration-none text-muted">Forgot password?</a>
+        </div>
+
+        <button class="btn w-100 text-white rounded-pill" style="background:#e8c4aa;">Sign In</button>
+
+        <p class="text-center mt-3 mb-0">
+          Don't have an account?
+          <a href="signup.html" data-bs-toggle="modal" data-bs-target="#signupModal">
+            Sign Up
+          </a>
+        </p>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="signupModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 auth-card p-4">
+
+        <p class="text-center">Begin your fragrance journey</p>
+        <h5 class="text-center mb-3">Create Account</h5>
+
+        <label>Full Name</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-person"></i></span>
+          <input type="text" class="form-control" placeholder="John Doe">
+        </div>
+
+        <label>Email Address</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-envelope"></i></span>
+          <input type="email" class="form-control" placeholder="you@example.com">
+        </div>
+
+        <label>Password</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-lock"></i></span>
+          <input type="password" class="form-control" placeholder="Create a password">
+        </div>
+
+        <label>Confirm Password</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-lock-fill"></i></span>
+          <input type="password" class="form-control" placeholder="Confirm your password">
+        </div>
+
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox">
+          <label class="form-check-label">
+            I agree to the Terms of Service and Privacy Policy
+          </label>
+        </div>
+
+        <button class="btn auth-btn w-100">Create Account</button>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="signupModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 auth-card p-4">
+
+        <p class="text-center">Begin your fragrance journey</p>
+        <h5 class="text-center mb-3">Create Account</h5>
+
+        <label>Full Name</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-person"></i></span>
+          <input type="text" class="form-control" placeholder="John Doe">
+        </div>
+
+        <label>Email Address</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-envelope"></i></span>
+          <input type="email" class="form-control" placeholder="you@example.com">
+        </div>
+
+        <label>Password</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-lock"></i></span>
+          <input type="password" class="form-control" placeholder="Create a password">
+        </div>
+
+        <label>Confirm Password</label>
+        <div class="input-group mb-3">
+          <span class="input-group-text bg-white"><i class="bi bi-lock-fill"></i></span>
+          <input type="password" class="form-control" placeholder="Confirm your password">
+        </div>
+
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox">
+          <label class="form-check-label">
+            I agree to the Terms of Service and Privacy Policy
+          </label>
+        </div>
+
+        <button class="btn auth-btn w-100">Create Account</button>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="cartModal">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content p-4 rounded-4">
+
+        <h4 class="mb-4">Shopping Cart</h4>
+
+        <div class="row g-4">
+
+          <div class="col-lg-8">
+            <div class="bg-light p-4 rounded-4 d-flex justify-content-between align-items-center">
+
+              <div class="d-flex align-items-center gap-3">
+                <img src="checkout2 (2).png" width="90" class="rounded-3">
+
+                <div>
+                  <h6>Channel</h6>
+                  <small class="text-muted">50ml</small>
+                  <div class="mt-2">
+                    <button class="btn btn-outline-secondary btn-sm">-</button>
+                    <span class="mx-2">1</span>
+                    <button class="btn btn-outline-secondary btn-sm">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-end">
+                <span class="fs-5 text-danger">🗑</span>
+                <div class="fw-semibold mt-2">Rs 550.00</div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="bg-light p-4 rounded-4">
+
+              <h6 class="mb-3">Order Summary</h6>
+
+              <div class="d-flex justify-content-between mb-2">
+                <span>Subtotal</span><span>Rs 550.00</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span>Shipping</span><span>Rs 150.00</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span>Tax</span><span>Rs 700.00</span>
+              </div>
+
+              <hr>
+
+              <div class="d-flex justify-content-between fw-bold mb-3">
+                <span>Total</span><span>Rs 700.00</span>
+              </div>
+
+              <button class="btn btn-warning w-100 mb-2">Proceed to Checkout</button>
+              <button class="btn btn-outline-secondary w-100">Continue Shopping</button>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="container bg-white my-4 p-4 rounded">
+
+    <p class="small text-center">Home / Blog / <b>The Art of Curating a Luxury Perfume Collection</b></p>
+    <h6 class="text-center mt-3">January 5, 2025</h6>
+    <p class="text-center text-muted">Perfume Collections</p>
+
+    <img src="collect.png" class="img-fluid rounded my-4">
+
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+
+        <p>Welcome, fragrance aficionados, to an exquisite journey into the captivating world of luxury perfume
+          collections. A symphony of
+          scents awaits as we delve into the art of curating a fragrance collection that reflects your essence, evokes
+          cherished memories,
+          and embraces the finest olfactory masterpieces. Just as a maestro conducts an orchestra, we invite you to
+          become
+          the conductor of your perfume symphony.</p>
+
+        <h5>The Perfume Collection: A Personal Overture</h5>
+        <p>A perfume collection is more than an assortment of fragrances; it is an extension of your
+          identity. Each bottle represents a note in your personal symphony, weaving together your moods,
+          experiences, and aspirations. As you embark on this aromatic journey, consider the emotions you wish to evoke,
+          the memories you wish to cherish, and the stories you want your fragrances to tell.</p>
+
+        <div class="row align-items-center my-4">
+          <div class="col-md-5">
+            <img src="blog2.png" class="img-fluid rounded">
+          </div>
+          <div class="col-md-7">
+            <h5>The Overture: Discovering Your Signature Scent</h5>
+            <p>The journey to curating a luxury perfume collection begins with discovering your signature scent.
+              This fragrance becomes your aromatic calling card, leaving a lasting impression wherever you go.
+              Explore a range of fragrances, from floral and woody to oriental and fresh, to find the one that
+              resonates deeply with your personality and style.</p>
+
+            <h5>Commemorating Milestones</h5>
+            <p>Just as the notes of a melody create beautiful harmonies, your perfume collection can mark
+              significant milestones in your life. Whether it's a fragrance you wore on your wedding day, a scent
+              that reminds you of a special vacation, or a perfume that celebrates personal achievements,
+              each bottle becomes a cherished chapter in your life story.</p>
+          </div>
+        </div>
+
+        <h5>Exploring the Fragrance Palette</h5>
+        <p>As you continue composing your collection, consider adding fragrances that explore
+          different facets of your personality. Include scents for various occasions—daytime freshness,
+          evening elegance, and everything in between. Just as an artist uses a diverse palette of colors,
+          a well-rounded perfume collection should encompass a range of olfactory experiences.</p>
+
+
+        <h5>Embracing Niche Gems</h5>
+        <p>Just as a symphony benefits from unique instruments, your perfume collection can be
+          enriched by embracing niche and artisanal fragrances. These hidden gems often offer rare and distinctive
+          compositions that set you apart and add depth to your fragrance wardrobe.</p>
+
+        <div class="row align-items-center my-4">
+          <div class="col-md-7">
+            <h5>Perfume as an Art Form</h5>
+            <p>Perfume is not merely a product; it is an art form. The perfumer is an artist who carefully crafts each
+              composition using precious ingredients to create a harmonious blend of top, heart, and base notes. By
+              appreciating perfume as art, you elevate your collection from simple fragrances to a curated gallery of
+              olfactory masterpieces.</p>
+
+            <h5>Displaying Your Symphony of Scents</h5>
+            <p>The grand finale of your perfume symphony lies in the elegant
+              presentation of your collection. A tastefully curated display
+              showcases the artistry of perfume bottles, transforming your
+              collection into an aesthetic marvel. Whether nestled on a vintage
+              vanity or arranged in a custom-made perfume cabinet, your
+              fragrant ensemble becomes an exquisite visual and olfactory
+              experience</p>
+          </div>
+          <div class="col-md-5">
+            <img src="blog3.png" class="img-fluid rounded">
+          </div>
+        </div>
+        <p>Dear perfume connoisseurs, may this guide inspire you to embark on a journey of curating a luxury perfume
+          collection that
+          harmonizes with your soul. As you add each new fragrance to your symphony, you ll find that your collection
+          becomes more than
+          an assemblage of scents it becomes a masterpiece of memories, emotions, and the art of perfumery</p>
+
+
+        <p>Happy curating!<br><b>Kiara Smith</b></p>
+
+        <div class="text-center my-4">
+          <p class="fw-bold">Share On</p>
+          <i class="bi bi-twitter fs-4 mx-2"></i>
+          <i class="bi bi-facebook fs-4 mx-2"></i>
+          <i class="bi bi-linkedin fs-4 mx-2"></i>
+        </div>
+
+        <div class="d-flex justify-content-between">
+          <span>&laquo; Previous Post</span>
+          <span>Next Post &raquo;</span>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <footer style="background:#e8c7ae;padding:100px 0 50px;">
+    <div class="container">
+
+      <div class="row g-5">
+
+
+        <div class="col-md-3">
+          <div class="d-flex align-items-center gap-2 mb-3">
+
+            <h4 class="mb-0 fw-bold">DIVINE AURA</h4>
+          </div>
+
+          <p class="fw-semibold">Download</p>
+          <div class="d-flex gap-2 mb-3">
+            <i class="bi bi-apple"></i>
+            <p>Available on appstore</p>
+            <i class="bi bi-google-play"></i>
+            <p>Available on googleplay</p>
+          </div>
+
+          <p class="fw-semibold">Secure Payments</p>
+              <div class="d-flex gap-2">
+                <i class="bi bi-passport"></i>
+                <i class="bi bi-paypal"></i>
+                <i class="bi bi-mask"></i>
+              </div>
+            </div>
+
+
+        <div class="col-md-3">
+          <h6 class="fw-bold mb-3">Pages</h6>
+          <ul class="list-unstyled d-grid gap-2">
+            <li>Home</li>
+            <li>Collections</li>
+            <li>Brand</li>
+            <li>Blog</li>
+            <li>Our Service</li>
+            <li>Contact Us</li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h6 class="fw-bold mb-3">Contact Us</h6>
+          <div class="d-grid gap-3">
+
+            <div class="d-flex gap-3">
+              <i class="bi bi-telephone fs-5"></i>
+              <div>+91 123 456 7890</div>
+            </div>
+
+            <div class="d-flex gap-3">
+              <i class="bi bi-envelope fs-5"></i>
+              <div>info@divineaura.com</div>
+            </div>
+
+            <div class="d-flex gap-3">
+              <i class="bi bi-geo-alt fs-5"></i>
+              <div>123 Fragrance Lane, DC<br>Pondicherry</div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <div class="col-md-3">
+          <h6 class="fw-bold mb-3">Follow Us</h6>
+          <div class="d-grid gap-2 mb-3">
+            <div><i class="bi bi-instagram"></i> Instagram</div>
+            <div><i class="bi bi-facebook me-2"></i>Facebook</div>
+          </div>
+
+          <h6 class="fw-bold mb-3">Legal Links</h6>
+          <div class="d-grid gap-2">
+            <div>Privacy Policy</div>
+            <div>Terms of Service</div>
+            <div>Shipping Policy</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="text-center pb-3 small">
+        ©2025 All rights reserved
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
